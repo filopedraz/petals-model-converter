@@ -1,3 +1,5 @@
+
+
 # Petals Model Converter
 
 Reshard any HF Model for Petals Decentralized Inference Engine.
@@ -45,7 +47,7 @@ git clone https://huggingface.co/premai-io/CodeLlama-34b-Instruct-hf
 ### 2. Change the variables
 
 ```python
-input_folder = "models/example/CodeLlama-34b-Instruct-hf"
+input_folder = "CodeLlama-34b-Instruct-hf"
 output_folder = "models/CodeLlama-34b-Instruct-hf"
 
 number_of_hidden_layers = 48
